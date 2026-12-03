@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect } from "react";
 import personaPreview from "../img/IHCPDF.png";
 import journeyPreview from "../img/IHCpdf2.png";
 import gestaoPreview from "../img/Gestaoavaliacao.png";
@@ -60,32 +60,23 @@ function PdfAttachment({ file, label, pages }) {
   const [typed, setTyped] = useState("");
   const [revealed, setRevealed] = useState(false);
   const [open, setOpen] = useState(false);
-  const intervalRef = useRef(null);
 
   useEffect(() => {
     const fullCommand = `open ${file}`;
 
-    setRevealed(false);
-    setTyped("");
-    setOpen(false);
-
-    if (intervalRef.current) {
-      clearInterval(intervalRef.current);
-    }
-
     let charCount = 0;
 
-    intervalRef.current = setInterval(() => {
+    const intervalId = setInterval(() => {
       charCount += 1;
       setTyped(fullCommand.slice(0, charCount));
 
       if (charCount >= fullCommand.length) {
-        clearInterval(intervalRef.current);
+        clearInterval(intervalId);
         setRevealed(true);
       }
     }, TYPE_SPEED);
 
-    return () => clearInterval(intervalRef.current);
+    return () => clearInterval(intervalId);
   }, [file]);
 
   const preview = PREVIEWS[file] || DEFAULT_PREVIEW;

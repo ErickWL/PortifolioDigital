@@ -38,7 +38,7 @@ function App() {
               <Route
                 path="/sobre"
                 element={
-                  <TerminalCat command={fileName("/sobre")} revealKey="/sobre">
+                  <TerminalCat key="/sobre" command={fileName("/sobre")}>
                     <Sobre />
                   </TerminalCat>
                 }
@@ -47,7 +47,7 @@ function App() {
               <Route
                 path="/perfil"
                 element={
-                  <TerminalCat command={fileName("/perfil")} revealKey="/perfil">
+                  <TerminalCat key="/perfil" command={fileName("/perfil")}>
                     <Perfil />
                   </TerminalCat>
                 }
@@ -58,7 +58,7 @@ function App() {
               <Route
                 path="/projetos"
                 element={
-                  <TerminalCat command={fileName("/projetos")} revealKey="/projetos">
+                  <TerminalCat key="/projetos" command={fileName("/projetos")}>
                     <Projetos />
                   </TerminalCat>
                 }
@@ -67,7 +67,7 @@ function App() {
               <Route
                 path="/eventos"
                 element={
-                  <TerminalCat command={fileName("/eventos")} revealKey="/eventos">
+                  <TerminalCat key="/eventos" command={fileName("/eventos")}>
                     <Eventos />
                   </TerminalCat>
                 }
@@ -76,7 +76,7 @@ function App() {
               <Route
                 path="/equipe"
                 element={
-                  <TerminalCat command={fileName("/equipe")} revealKey="/equipe">
+                  <TerminalCat key="/equipe" command={fileName("/equipe")}>
                     <Equipe />
                   </TerminalCat>
                 }
@@ -85,7 +85,7 @@ function App() {
               <Route
                 path="/contato"
                 element={
-                  <TerminalCat command={fileName("/contato")} revealKey="/contato">
+                  <TerminalCat key="/contato" command={fileName("/contato")}>
                     <Contato />
                   </TerminalCat>
                 }

@@ -60,7 +60,7 @@ function Atividades() {
         ))}
       </div>
 
-      <TerminalCat command={`${selected.id}.md`} revealKey={selected.id}>
+      <TerminalCat key={selected.id} command={`${selected.id}.md`}>
         <div className="ativ-entry">
 
           <div className="log-head">
@@ -188,6 +188,7 @@ function Atividades() {
 
           {selected.anexoPdf && (
             <PdfAttachment
+              key={selected.id}
               file={selected.anexoPdf}
               label={selected.anexoPdfLabel}
             />

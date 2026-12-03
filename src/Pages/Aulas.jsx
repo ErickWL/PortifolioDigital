@@ -104,8 +104,8 @@ function Aulas() {
       </div>
 
       <TerminalCat
+        key={selected.id}
         command={selected.fileName || `${selected.id}.log`}
-        revealKey={selected.id}
       >
         <div className="log-entry">
 

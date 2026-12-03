@@ -1,4 +1,3 @@
-import { Camera } from "lucide-react";
 import SectionLabel from "../Components/SectionLabel";
 import { STACK } from "../data/stack";
 import profileicon from "../img/profileicon.jpg";

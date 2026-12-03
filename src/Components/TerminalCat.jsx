@@ -1,37 +1,28 @@
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect } from "react";
 
 const TYPE_SPEED = 35; // ms por caractere
 
-function TerminalCat({ command, revealKey, children }) {
+function TerminalCat({ command, children }) {
   const [typed, setTyped] = useState("");
   const [revealed, setRevealed] = useState(false);
-  const intervalRef = useRef(null);
 
   useEffect(() => {
     const fullCommand = `cat ${command}`;
 
-    setRevealed(false);
-    setTyped("");
-
-    if (intervalRef.current) {
-      clearInterval(intervalRef.current);
-    }
-
     let charCount = 0;
 
-    intervalRef.current = setInterval(() => {
+    const intervalId = setInterval(() => {
       charCount += 1;
       setTyped(fullCommand.slice(0, charCount));
 
       if (charCount >= fullCommand.length) {
-        clearInterval(intervalRef.current);
+        clearInterval(intervalId);
         setRevealed(true);
       }
     }, TYPE_SPEED);
 
-    return () => clearInterval(intervalRef.current);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [revealKey]);
+    return () => clearInterval(intervalId);
+  }, [command]);
 
   return (
     <>
