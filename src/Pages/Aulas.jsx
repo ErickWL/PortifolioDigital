@@ -6,6 +6,7 @@ import TerminalCat from "../Components/TerminalCat";
 import { AULAS } from "../data/aulas";
 
 function getDirectory(aula) {
+  if (aula.semAula) return "Sem aula";
   if (aula.tags.includes("IHC")) return "IHC";
   if (aula.tags.includes("POO")) return "POO";
   if (aula.tags.includes("Gestão Ágil")) return "Gestão Ágil";
@@ -124,17 +125,19 @@ function Aulas() {
 
           <p className="log-field">
             <strong>
-              Sobre a aula —
+              {selected.semAula ? "Aviso —" : "Sobre a aula —"}
             </strong>{" "}
             {selected.sobre}
           </p>
 
-          <p className="log-field">
-            <strong>
-              Reflexão —
-            </strong>{" "}
-            {selected.reflexao}
-          </p>
+          {selected.reflexao && (
+            <p className="log-field">
+              <strong>
+                Reflexão —
+              </strong>{" "}
+              {selected.reflexao}
+            </p>
+          )}
 
           {selected.atividadeId && (
             <Link

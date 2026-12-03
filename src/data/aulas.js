@@ -191,4 +191,251 @@ export const AULAS = [
     reflexao:
       "Formalizar a entrega separou o momento de apresentar (14/09, ao vivo) do momento de documentar (21/09, por escrito) — ajudou a revisar e deixar o mapa conceitual mais claro do que ficou só na apresentação oral.",
   },
+
+  {
+    id: "aula-24-09",
+    date: "24/09/2026",
+    fileName: "aula-24-09.log",
+    tags: ["POO", "Projeto Integrador"],
+    sobre:
+      "aula dedicada à atualização do Projeto Integrador (AmbyData), com o grupo trabalhando no andamento do projeto durante o horário de TPII.",
+    reflexao:
+      "Ter uma aula inteira para o PI deu tempo de alinhar o grupo e avançar no que estava parado, sem a pressão de dividir a atenção com outro conteúdo.",
+  },
+
+  {
+    id: "aula-28-09",
+    date: "28/09/2026",
+    fileName: "aula-28-09.log",
+    tags: ["Gestão Ágil", "Projeto Integrador"],
+    sobre:
+      "aula dedicada à atualização do Projeto Integrador (AmbyData), na semana anterior à entrega da primeira versão do projeto (05/10).",
+    reflexao:
+      "Atualizar o PI um pouco antes da entrega ajudou a enxergar o que já estava de pé e o que ainda faltava — um exercício de transparência típico do trabalho em ciclos curtos.",
+  },
+
+  {
+    id: "aula-01-10",
+    date: "01/10/2026",
+    fileName: "aula-01-10.log",
+    semAula: true,
+    tags: ["Visita Técnica"],
+    sobre:
+      "sem aula — visita técnica à Kion. A aula será reposta em outra data.",
+  },
+
+  {
+    id: "aula-05-10",
+    date: "05/10/2026",
+    fileName: "aula-05-10.log",
+    tags: ["Gestão Ágil", "Projeto Integrador", "Entrega"],
+    sobre:
+      "entrega da primeira versão do Projeto Integrador (AmbyData) em Gestão Ágil de Projetos de Software.",
+    reflexao:
+      "Entregar uma primeira versão, mesmo ainda incompleta, reforça a lógica ágil: colocar algo concreto em mãos cedo para receber retorno e ajustar o rumo nas próximas iterações, em vez de esperar o projeto 'ficar perfeito'.",
+  },
+
+  {
+    id: "aula-08-10",
+    date: "08/10/2026",
+    fileName: "aula-08-10.log",
+    semAula: true,
+    tags: ["Semana da Tecnologia"],
+    sobre:
+      "sem aula — Semana da Tecnologia (05 a 09/10).",
+  },
+
+  {
+    id: "aula-12-10",
+    date: "12/10/2026",
+    fileName: "aula-12-10.log",
+    semAula: true,
+    tags: ["Feriado"],
+    sobre: "sem aula — feriado.",
+  },
+
+  {
+    id: "aula-15-10",
+    date: "15/10/2026",
+    fileName: "aula-15-10.log",
+    semAula: true,
+    tags: ["Feriado"],
+    sobre: "sem aula — feriado.",
+  },
+
+  {
+    id: "aula-19-10",
+    date: "19/10/2026",
+    atividadeId: "atividade-19-10-ihc",
+    tags: ["Gestão Ágil", "Avaliação de Protótipo"],
+    sobre:
+      "o mesmo trabalho feito em IHC foi aproveitado em Gestão Ágil: análise dos sistemas dos outros grupos, registrando pontos positivos, pontos negativos e sugestões de melhoria para cada projeto.",
+    reflexao:
+      "Olhar o projeto de outra equipe com olhos de usuário mostrou como problemas simples (tela faltando, botão sem função, erro sem explicação) são óbvios de fora e passam despercebidos por quem está desenvolvendo.",
+  },
+
+  {
+    id: "aula-19-10-ihc",
+    date: "19/10/2026",
+    fileName: "aula-19-10.log",
+    atividadeId: "atividade-19-10-ihc",
+    tags: ["IHC", "Avaliação de Protótipo", "UX"],
+    sobre:
+      "atividade prática de avaliação de protótipo funcional e dinâmica de UX: cada grupo navegou pelos sistemas dos demais, registrando pontos positivos, problemas encontrados e sugestões de melhoria sob a ótica de usabilidade. As respostas foram elaboradas e entregues em 26/10.",
+    reflexao:
+      "Avaliar sistemas de outros grupos serviu como checklist para o nosso próprio projeto: edição limitada, navegação confusa e falta de responsividade são problemas de usabilidade que dá para evitar desde o início.",
+  },
+
+  {
+    id: "aula-22-10",
+    date: "22/10/2026",
+    fileName: "aula-22-10.log",
+    semAula: true,
+    tags: ["Aula Remanejada"],
+    sobre: "sem aula — aula remanejada para data posterior.",
+  },
+
+  {
+    id: "aula-26-10-ihc",
+    date: "26/10/2026",
+    fileName: "aula-26-10.log",
+    atividadeId: "atividade-19-10-ihc",
+    tags: ["IHC", "Relatório UX"],
+    sobre:
+      "realização e apresentação das respostas da atividade de 19/10: relatório de análise dos sistemas de outros grupos, consolidando pontos positivos, problemas identificados, sugestões de melhoria e uma conclusão geral.",
+    reflexao:
+      "Escrever a conclusão geral obrigou a conectar os problemas dos outros grupos com o que precisamos evitar no nosso: interfaces intuitivas, funcionalidades completas e acesso que realmente funcione para quem vai testar.",
+  },
+
+  {
+    id: "aula-29-10",
+    date: "29/10/2026",
+    fileName: "aula-29-10.log",
+    atividadeId: "atividade-29-10",
+    tags: ["POO", "Classes e Objetos"],
+    sobre:
+      "estudo de caso prático da locadora 'RodaFácil': modelar em Python, no PyCharm, a classe Carro (modelo, marca, ano e quilometragem), com os métodos exibir_informacoes e realizar_viagem, e simular o uso com pelo menos dois carros no bloco principal.",
+    reflexao:
+      "Foi um bom exercício para fixar o básico de POO: construtor, uso do self e o fato de cada objeto manter o seu próprio estado — a viagem de um carro altera só a quilometragem dele.",
+  },
+
+  {
+    id: "aula-02-11",
+    date: "02/11/2026",
+    fileName: "aula-02-11.log",
+    semAula: true,
+    tags: ["Feriado"],
+    sobre: "sem aula — feriado.",
+  },
+
+  {
+    id: "aula-05-11",
+    date: "05/11/2026",
+    fileName: "aula-05-11.log",
+    atividadeId: "atividade-05-11",
+    tags: ["POO", "Atividades"],
+    sobre:
+      "aula de conceitos de POO com um roteiro de 20 atividades práticas em Python, divididas em quatro blocos: Classes, Objetos, Herança e Polimorfismo, além de um estudo de caso.",
+    reflexao:
+      "Ver os quatro blocos em sequência mostrou como um conceito se apoia no outro: primeiro a classe, depois os objetos que ela gera, a herança que reaproveita código e o polimorfismo que permite comportamentos diferentes para a mesma ação.",
+  },
+
+  {
+    id: "aula-07-11",
+    date: "07/11/2026",
+    fileName: "aula-07-11.log",
+    atividadeId: "atividade-07-11",
+    tags: ["POO", "Reposição"],
+    sobre:
+      "reposição de aula via Teams com o estudo de caso do Sistema de Biblioteca: classes Usuario, Aluno e Professor, encapsulamento de atributos privados e polimorfismo no cálculo de multa por atraso (R$ 2,00 por dia para alunos e R$ 1,00 por dia para professores).",
+    reflexao:
+      "O caso reuniu os quatro pilares de POO num único sistema, o que ajudou a enxergar como eles trabalham juntos: a herança evita repetição, o encapsulamento protege o estado e o polimorfismo muda só a regra da multa.",
+  },
+
+  {
+    id: "aula-09-11",
+    date: "09/11/2026",
+    tags: ["Gestão Ágil", "Avaliação"],
+    sobre:
+      "dia da prova de Gestão Ágil de Projetos de Software.",
+    reflexao:
+      "A prova foi o momento de reunir o que foi visto ao longo do semestre — modelos de gestão, Scrum, Kanban e a diferença entre abordagem tradicional e ágil — e aplicar no contexto do nosso PI.",
+  },
+
+  {
+    id: "aula-09-11-ihc",
+    date: "09/11/2026",
+    fileName: "aula-09-11.log",
+    tags: ["IHC", "Avaliação"],
+    sobre:
+      "dia da prova de Interação Humano-Computador.",
+    reflexao:
+      "A prova fechou a parte de IHC do semestre, retomando os conceitos trabalhados nas aulas e nas atividades, como persona, jornada do usuário e avaliação de protótipos.",
+  },
+
+  {
+    id: "aula-12-11",
+    date: "12/11/2026",
+    fileName: "aula-12-11.log",
+    atividadeId: "atividade-12-11",
+    tags: ["POO", "Interface Gráfica"],
+    sobre:
+      "aula sobre conceitos de interface gráfica e continuidade das atividades em Python, combinando POO com bibliotecas.",
+    reflexao:
+      "Ligar POO a bibliotecas de interface mostrou que as classes não servem só para organizar o código: elas também estruturam telas, botões e a forma como o usuário interage com o sistema.",
+  },
+
+  {
+    id: "aula-16-11",
+    date: "16/11/2026",
+    fileName: "aula-16-11.log",
+    atividadeId: "atividade-16-11",
+    tags: ["POO", "QR Code", "Apresentação"],
+    sobre:
+      "apresentação do trabalho de TPII do Grupo 2 sobre a biblioteca qrcode em Python. Como o dia caiu numa segunda-feira, a apresentação aconteceu durante as aulas de Gestão Ágil e IHC, embora o trabalho seja de TPII.",
+    reflexao:
+      "Preparar a apresentação exigiu entender a biblioteca por inteiro — para que serve, vantagens, limitações e um exemplo funcional — e não só fazer o código rodar.",
+  },
+
+  {
+    id: "aula-19-11",
+    date: "19/11/2026",
+    fileName: "aula-19-11.log",
+    tags: ["POO", "Projeto Integrador"],
+    sobre:
+      "aula com foco em desenvolver o Projeto Integrador e o mini-projeto.",
+    reflexao:
+      "Com a semana de apresentação do PI chegando, o tempo de aula dedicado ao desenvolvimento ajudou a fechar pendências e alinhar o grupo.",
+  },
+
+  {
+    id: "aula-23-11",
+    date: "23/11 a 27/11/2026",
+    fileName: "aula-23-11.log",
+    semAula: true,
+    tags: ["Projeto Integrador"],
+    sobre:
+      "sem aula — semana de apresentação do Projeto Integrador para a banca e os docentes.",
+  },
+
+  {
+    id: "aula-30-11",
+    date: "30/11/2026",
+    fileName: "aula-30-11.log",
+    semAula: true,
+    tags: ["Sem aula"],
+    sobre: "sem aula.",
+  },
+
+  {
+    id: "aula-03-12",
+    date: "03/12/2026",
+    fileName: "aula-03-12.log",
+    atividadeId: "atividade-03-12",
+    tags: ["POO", "Entrega", "Portfólio Digital"],
+    sobre:
+      "entrega do portfólio digital e do trabalho de TPII: estudo de caso de Registro de Presença em Evento com Tkinter e SQLite, acompanhado de vídeo de apresentação.",
+    reflexao:
+      "O estudo de caso juntou interface gráfica, validação de campos e persistência em banco local num programa só — um fechamento bom para o semestre, porque usa na prática o que foi visto em POO e bibliotecas.",
+  },
 ];

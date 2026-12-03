@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useParams, useNavigate } from "react-router-dom";
+import { Navigate, useNavigate, useParams } from "react-router-dom";
 
 import SectionLabel from "../Components/SectionLabel";
 import TerminalCat from "../Components/TerminalCat";
@@ -14,12 +14,21 @@ function Atividades() {
     id || ATIVIDADES[ATIVIDADES.length - 1].id
   );
 
-  const activeId = id || selectedId;
-  const selected = ATIVIDADES.find((atividade) => atividade.id === activeId);
+  const defaultActivity = ATIVIDADES[ATIVIDADES.length - 1];
+  const requestedId = id || selectedId;
+  const selected =
+    ATIVIDADES.find((atividade) => atividade.id === requestedId) ||
+    defaultActivity;
+  const activeId = selected.id;
+  const invalidRoute = id && !ATIVIDADES.some((atividade) => atividade.id === id);
 
   function select(newId) {
     setSelectedId(newId);
     navigate(`/atividades/${newId}`);
+  }
+
+  if (invalidRoute) {
+    return <Navigate to="/atividades" replace />;
   }
 
   return (
@@ -151,6 +160,20 @@ function Atividades() {
                       </p>
                     </div>
                   ))}
+
+                  {cenario.boasPraticas && (
+                    <div className="ativ-boas-praticas">
+                      <p className="ativ-boas-praticas-label">
+                        <strong>Boas práticas —</strong>{" "}
+                        {cenario.boasPraticas.descricao}
+                      </p>
+                      {cenario.boasPraticas.codigo && (
+                        <pre className="ativ-codigo">
+                          <code>{cenario.boasPraticas.codigo}</code>
+                        </pre>
+                      )}
+                    </div>
+                  )}
                 </div>
               ))}
 
@@ -168,6 +191,20 @@ function Atividades() {
               file={selected.anexoPdf}
               label={selected.anexoPdfLabel}
             />
+          )}
+
+          {selected.links && (
+            <p className="log-field">
+              <strong>Links —</strong>{" "}
+              {selected.links.map((link, i) => (
+                <span key={link.url}>
+                  {i > 0 && " · "}
+                  <a href={link.url} target="_blank" rel="noreferrer">
+                    {link.label}
+                  </a>
+                </span>
+              ))}
+            </p>
           )}
 
           {selected.reflexaoIndividual && (

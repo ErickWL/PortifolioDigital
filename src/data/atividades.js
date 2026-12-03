@@ -518,5 +518,367 @@ export const ATIVIDADES = [
     reflexaoIndividual:
       "Ver o Scrum validado em contextos tão diferentes (ML, produto de software, BI) deixou mais concreta a ideia de que a metodologia se adapta ao domínio — e ajudou a justificar, com base teórica, as escolhas de gestão ágil que estamos fazendo no próprio AmbyData.",
   },
+
+  {
+    id: "atividade-19-10-ihc",
+    tipo: "cenarios",
+    titulo:
+      "Atividade Prática: Avaliação de Protótipo Funcional e Dinâmica UX",
+    disciplina: "Interação Humano-Computador (IHC) / 3º DSM",
+    professora: "Waldinelly Costa",
+    data: "19/10/2026",
+    orientacao:
+      "Atividade prática em sala (19/10) — respostas realizadas em 26/10 e anexadas em PDF. Os grupos avaliados aparecem de forma anônima.",
+    anexoPdf: "RelatorioUX-AnaliseSistemas.pdf",
+    anexoPdfLabel: "Relatório de Análise dos Sistemas de Outros Grupos — UX",
+    links: [
+      {
+        label: "Enunciado da atividade em PDF",
+        url: "/docs/Atividade_Prototipo_Funcional_IHC_Agil.pdf",
+      },
+    ],
+    cenarios: [
+      {
+        titulo: "Análise dos sistemas dos outros grupos",
+        enunciado:
+          "Cada grupo navegou pelos protótipos funcionais das demais equipes e registrou, para cada sistema, os pontos positivos, os problemas identificados e uma sugestão de melhoria sob a ótica de usabilidade.",
+        perguntas: [
+          {
+            pergunta: "Grupo A",
+            resposta:
+              "Positivo: design de interface agradável e visualmente interessante. Negativos: não é possível editar o formulário, o acesso ao perfil pela bolinha de perfil não funciona e a edição do formulário tem limitações. Sugestão: permitir editar os formulários e tornar o acesso ao perfil mais intuitivo, com um botão funcional.",
+          },
+          {
+            pergunta: "Grupo B",
+            resposta:
+              "Positivo: design de interface agradável e visualmente interessante. Negativo: o sistema tinha apenas a tela de login, o que impediu avaliar as demais funcionalidades. Sugestão: desenvolver as outras telas e permitir que o usuário navegue pelas funcionalidades.",
+          },
+          {
+            pergunta: "Grupo C",
+            resposta:
+              "Positivo: design de interface agradável e visualmente interessante. Problemas: o simulador fiscal não calculou (mensagem de erro pedindo para verificar se o backend estava rodando), faltava ícone na barra de pesquisa e havia acesso total a outros contratos. Sugestão: verificar acesso, permissões e disponibilidade do sistema para que os usuários consigam testar as funcionalidades.",
+          },
+          {
+            pergunta: "Grupo D",
+            resposta:
+              "Positivo: design de interface agradável e visualmente interessante. Problemas: falha em um vídeo e falta de responsividade. Sugestão: verificar se o sistema está disponível e se os usuários têm as permissões necessárias para acessá-lo.",
+          },
+          {
+            pergunta: "Conclusão geral",
+            resposta:
+              "Os problemas encontrados se concentraram em edição de formulários, navegação entre telas e disponibilidade de acesso. As avaliações mostram a importância de criar interfaces intuitivas, entregar funcionalidades completas e garantir que os usuários consigam acessar e testar os sistemas — referência para melhorar a usabilidade do próprio projeto.",
+          },
+        ],
+      },
+    ],
+    reflexaoIndividual:
+      "Avaliar o trabalho dos outros grupos como usuário deixou claro que muitos problemas de usabilidade são invisíveis para quem desenvolve. O relatório virou um checklist para revisar o nosso projeto: formulários editáveis, navegação completa, acesso funcionando e responsividade.",
+  },
+
+  {
+    id: "atividade-29-10",
+    tipo: "cenarios",
+    titulo: 'Estudo de Caso Prático: O Sistema de Locação "RodaFácil"',
+    disciplina: "Técnicas de Programação II (TPII) / 3º DSM",
+    professora: "Waldinelly Costa",
+    data: "29/10/2026",
+    orientacao:
+      "Atividade individual — a resolução em Python está disponível no link abaixo.",
+    anexoPdf: "EstudoCaso-RodaFacil.pdf",
+    anexoPdfLabel: "Enunciado — Estudo de Caso RodaFácil",
+    links: [
+      {
+        label: "Resolução em Python — RodaFácil",
+        url: "/docs/resolucao_estudo_caso_roda_facil.py",
+      },
+    ],
+    cenarios: [
+      {
+        titulo: "Classe Carro (roda_facil.py)",
+        enunciado:
+          'A locadora de veículos "RodaFácil" precisa informatizar o controle da frota recém-adquirida: hoje tudo é anotado em cadernos, o que gera confusão sobre quais veículos estão disponíveis, sua quilometragem e seu estado de conservação. O desafio é criar um protótipo orientado a objetos em Python, no PyCharm.',
+        perguntas: [
+          {
+            pergunta: "Requisitos da classe Carro",
+            resposta:
+              "Classe Carro com construtor (__init__) que recebe modelo, marca, ano e quilometragem; método exibir_informacoes(self), que imprime um resumo dos dados do veículo; e método realizar_viagem(self, km), que soma a quilometragem percorrida ao total do carro.",
+          },
+          {
+            pergunta: "Bloco principal",
+            resposta:
+              'No bloco if __name__ == "__main__": instanciar pelo menos dois carros diferentes, exibir as informações iniciais, simular uma viagem com um deles e exibir as informações atualizadas.',
+          },
+          {
+            pergunta: "Resolução",
+            resposta:
+              "A implementação completa está disponível no arquivo Python vinculado abaixo.",
+          },
+        ],
+      },
+    ],
+    reflexaoIndividual:
+      "O caso mostra por que POO ajuda em problemas do dia a dia: cada carro vira um objeto com o próprio estado, e as regras (como somar a quilometragem) ficam dentro da classe, em vez de espalhadas pelo programa.",
+  },
+
+  {
+    id: "atividade-05-11",
+    tipo: "cenarios",
+    titulo: "Roteiro de Práticas de POO em Python — 20 Atividades",
+    disciplina: "Técnicas de Programação II (TPII) / 3º DSM",
+    professora: "Waldinelly Costa",
+    data: "05/11/2026",
+    orientacao: "Atividade individual — resoluções a serem anexadas.",
+    anexoPdf: "Atividades-POO-20.pdf",
+    anexoPdfLabel: "Roteiro de Práticas de POO em Python (PyCharm)",
+    cenarios: [
+      {
+        titulo: "Bloco 1: Classes (Atividades 1 a 5)",
+        enunciado:
+          "Criar classes com atributos e métodos: Email (enviar), Produto (valor total em estoque), Smartphone (carregar), Funcionario (promover) e LivroBiblioteca (emprestar, com disponibilidade booleana).",
+        perguntas: [
+          {
+            pergunta: "Resolução",
+            resposta: "Pendente — resoluções a serem enviadas.",
+          },
+        ],
+      },
+      {
+        titulo: "Bloco 2: Objetos (Atividades 6 a 10)",
+        enunciado:
+          "Instanciar e usar as classes do bloco anterior: dois e-mails, três produtos com cálculo de estoque, dois smartphones com tempos de carga diferentes, a promoção de um funcionário e o empréstimo duplo de um livro, validando o atributo booleano.",
+        perguntas: [
+          {
+            pergunta: "Resolução",
+            resposta: "Pendente — resoluções a serem enviadas.",
+          },
+        ],
+      },
+      {
+        titulo: "Bloco 3: Herança (Atividades 11 a 15)",
+        enunciado:
+          "Criar classes base e filhas: Usuario e Administrador, Veiculo e Caminhao, Eletrodomestico e Microondas, ContaBancaria e ContaPoupanca, Animal e Gato (com sobrescrita do som).",
+        perguntas: [
+          {
+            pergunta: "Resolução",
+            resposta: "Pendente — resoluções a serem enviadas.",
+          },
+        ],
+      },
+      {
+        titulo: "Bloco 4: Polimorfismo (Atividades 16 a 20)",
+        enunciado:
+          "Sobrescrever métodos em classes filhas: Notificacao (e-mail e SMS), impressão de documentos PDF e Word, cálculo de frete (Sedex e transportadora), instrumentos musicais (violão e bateria) e cálculo de bônus por cargo (desenvolvedor e gerente).",
+        perguntas: [
+          {
+            pergunta: "Resolução",
+            resposta: "Pendente — resoluções a serem enviadas.",
+          },
+        ],
+      },
+    ],
+    reflexaoIndividual:
+      "Praticar os quatro blocos em sequência ajudou a ver a progressão: classe, objeto, herança e polimorfismo. Fazer vinte atividades curtas fixa a sintaxe, mas o principal ganho é reconhecer quando cada conceito resolve o problema.",
+  },
+
+  {
+    id: "atividade-07-11",
+    tipo: "cenarios",
+    titulo: "Estudo de Caso Prático: Sistema de Biblioteca Orientado a Objetos",
+    disciplina: "Técnicas de Programação II (TPII) / 3º DSM",
+    professora: "Waldinelly Costa",
+    data: "07/11/2026",
+    orientacao:
+      "Reposição via Teams — atividade individual; resolução em Python disponível abaixo.",
+    anexoPdf: "EstudoCaso-Biblioteca.pdf",
+    anexoPdfLabel: "Enunciado — Estudo de Caso Biblioteca",
+    links: [
+      {
+        label: "Resolução em Python — Sistema de Biblioteca",
+        url: "/docs/resolucao_estudo_caso_biblioteca.py",
+      },
+    ],
+    cenarios: [
+      {
+        titulo: "Biblioteca da Fatec Indaiatuba",
+        enunciado:
+          "A biblioteca precisa automatizar o controle de empréstimo e devolução do acervo, hoje feito manualmente, com filas e margem para erros no cálculo de multas. O protótipo em Python deve atender dois perfis de usuário: Alunos e Professores.",
+        perguntas: [
+          {
+            pergunta: "Classes e Objetos",
+            resposta:
+              "Uma classe Livro (título, autor e status de disponibilidade) e uma classe base Usuario.",
+          },
+          {
+            pergunta: "Herança",
+            resposta:
+              "As classes Aluno e Professor herdam de Usuario, reaproveitando os atributos comuns de identificação e controle de empréstimo.",
+          },
+          {
+            pergunta: "Encapsulamento",
+            resposta:
+              "Atributos sensíveis (identificação/RA, quantidade de livros emprestados e disponibilidade do livro) protegidos com a convenção __, alterados apenas por métodos públicos seguros.",
+          },
+          {
+            pergunta: "Polimorfismo",
+            resposta:
+              "Método calcular_multa na classe base, com comportamento diferente por tipo de usuário: aluno paga R$ 2,00 por dia de atraso e professor paga R$ 1,00 por dia.",
+          },
+          {
+            pergunta: "Resolução",
+            resposta:
+              "A implementação completa está disponível no arquivo Python vinculado abaixo.",
+          },
+        ],
+      },
+    ],
+    reflexaoIndividual:
+      "Este caso reúne os quatro pilares em um mesmo sistema. A multa diferente por perfil é um bom exemplo de polimorfismo: o resto do código chama calcular_multa sem precisar saber se o usuário é aluno ou professor.",
+  },
+
+  {
+    id: "atividade-12-11",
+    tipo: "cenarios",
+    titulo: "Estudo de Caso e Gabarito: Sistema de Biblioteca",
+    disciplina: "Técnicas de Programação II (TPII) / 3º DSM",
+    professora: "Waldinelly Costa",
+    data: "12/11/2026",
+    orientacao:
+      "Material de estudo com gabarito; a implementação Python revisada está disponível no link abaixo.",
+    anexoPdf: "Estudo_de_Caso_Sistema_Biblioteca_DSM.pdf",
+    anexoPdfLabel: "Estudo de Caso e Gabarito — Sistema de Biblioteca",
+    links: [
+      {
+        label: "Resolução em Python — Sistema de Biblioteca",
+        url: "/docs/resolucao_estudo_caso_biblioteca.py",
+      },
+    ],
+    cenarios: [
+      {
+        titulo: "Empréstimos, devoluções e cálculo de multas",
+        enunciado:
+          "O sistema da biblioteca atende alunos e professores, controla livros disponíveis e emprestados e calcula multas diferentes por dia de atraso para cada perfil.",
+        perguntas: [
+          {
+            pergunta: "Classes e encapsulamento",
+            resposta:
+              "Livro controla sua disponibilidade; Usuario mantém a identificação e a quantidade de empréstimos protegidas, expondo operações públicas para consultar e alterar esses dados.",
+          },
+          {
+            pergunta: "Herança e polimorfismo",
+            resposta:
+              "Aluno e Professor especializam Usuario e implementam calcular_multa com taxas de R$ 2,00 e R$ 1,00 por dia de atraso, respectivamente.",
+          },
+          {
+            pergunta: "Resolução",
+            resposta:
+              "A implementação revisada está disponível no arquivo Python vinculado abaixo.",
+          },
+        ],
+      },
+    ],
+    reflexaoIndividual:
+      "O exemplo conecta encapsulamento, herança e polimorfismo a um fluxo real de empréstimo, mostrando como diferentes regras de multa podem ser usadas por meio da mesma interface.",
+  },
+
+  {
+    id: "atividade-16-11",
+    tipo: "cenarios",
+    titulo: "Apresentação: Biblioteca qrcode em Python (Grupo 2)",
+    disciplina: "Técnicas de Programação II (TPII) / 3º DSM",
+    professora: "Waldinelly Costa",
+    data: "16/11/2026",
+    integrantes: [
+      "Andressa de Souza Engel",
+      "Erick Weiller Lansarin",
+      "Guilherme Casseb Zullo Do Rosario",
+      "Victor César Leite Da Silva",
+      "Vitória Caroline Gouveia De Oliveira",
+    ],
+    orientacao:
+      "Atividade em grupo — apresentação de até 15 minutos, feita nas aulas de Gestão Ágil e IHC por cair numa segunda-feira.",
+    anexoPdf: "Atividade-BibliotecasGUI-Python.pdf",
+    anexoPdfLabel: "Diretrizes — Principais Bibliotecas em Python",
+    links: [
+      {
+        label: "Apresentação (Canva)",
+        url: "https://canva.link/jeggvijyvn01rbc",
+      },
+      {
+        label: "GitHub — qrcode-generator-python",
+        url: "https://github.com/engelandressa/qrcode-generator-python/",
+      },
+    ],
+    cenarios: [
+      {
+        titulo: "Biblioteca qrcode em Python",
+        enunciado:
+          "Cada grupo escolheu uma biblioteca do ecossistema Python para estudo aprofundado, com explicação conceitual, demonstração prática no PyCharm e roteiro passo a passo. O Grupo 2 apresentou a biblioteca qrcode.",
+        perguntas: [
+          {
+            pergunta: "Explicação conceitual",
+            resposta:
+              "Origem, propósito, vantagens, desvantagens e casos de uso da biblioteca — conteúdo na apresentação (link abaixo).",
+          },
+          {
+            pergunta: "Demonstração prática",
+            resposta:
+              "Exemplo prático desenvolvido em Python para gerar QR Codes — código no repositório do grupo (link abaixo).",
+          },
+        ],
+      },
+    ],
+    reflexaoIndividual:
+      "Estudar uma biblioteca de ponta a ponta — para que serve, onde ela limita e como usar — é diferente de só copiar um exemplo. Apresentar para a turma obrigou o grupo a explicar o que cada parte do código faz.",
+  },
+
+  {
+    id: "atividade-03-12",
+    tipo: "cenarios",
+    titulo:
+      "Estudo de Caso: Registro de Presença em Evento com Tkinter e SQLite",
+    disciplina: "Técnicas de Programação II (TPII) / 3º DSM",
+    professora: "Waldinelly Costa",
+    data: "03/12/2026",
+    orientacao:
+      "Entrega do trabalho de TPII junto com o portfólio — vídeo do trabalho disponível no link abaixo.",
+    anexoPdf: "EstudoCaso-Presenca-Tkinter-SQLite.pdf",
+    anexoPdfLabel: "Enunciado — Registro de Presença (Tkinter + SQLite)",
+    links: [
+      {
+        label: "Vídeo do trabalho (YouTube)",
+        url: "https://youtu.be/u7NRZhPFKys",
+      },
+      {
+        label: "Resolução em Python — Registro de Presença",
+        url: "/docs/resolucao_estudo_caso_presenca.py",
+      },
+    ],
+    cenarios: [
+      {
+        titulo: "Janela desktop de presença com banco local",
+        enunciado:
+          "Na recepção de um workshop ou palestra, registrar quem chegou informando o nome do participante e a turma/curso/e-mail em uma pequena janela desktop. Os registros ficam salvos em um banco local (presencas.db) e aparecem na tela.",
+        perguntas: [
+          {
+            pergunta: "Objetivo",
+            resposta:
+              "Usar tkinter para a interface gráfica e sqlite3 para persistir os dados, impedir a confirmação com campos vazios e atualizar a lista logo após cada registro.",
+          },
+          {
+            pergunta: "Estrutura do programa",
+            resposta:
+              "Uma função cria o banco e a tabela presencas; outra valida os campos, avisa com messagebox quando algum está vazio e insere o registro; uma terceira consulta a tabela e preenche a lista na tela, do registro mais recente para o mais antigo.",
+          },
+          {
+            pergunta: "Resolução",
+            resposta:
+              "A implementação completa está disponível no arquivo Python vinculado abaixo.",
+          },
+        ],
+      },
+    ],
+    reflexaoIndividual:
+      "Juntar interface, validação e banco de dados em um programa pequeno mostra como as peças se encaixam: a tela só coleta, a validação protege o banco e a lista sempre reflete o que foi salvo.",
+  },
 ];
 

@@ -45,6 +45,33 @@ function Eventos() {
 
       </div>
 
+      <div className="card">
+
+        <div className="card-head">
+
+          <h2>
+            Semana de Tecnologia — Outubro 2026
+          </h2>
+
+          <span className="tag">
+            Fatec Indaiatuba
+          </span>
+
+        </div>
+
+        <p className="muted">
+          Inovação Sustentável e Mobilidade Urbana
+        </p>
+
+        <p>
+          Nova edição da Semana de Tecnologia, realizada de
+          05 a 09 de outubro de 2026, com foco em inovação
+          sustentável e mobilidade urbana. Durante a semana
+          não houve aulas regulares.
+        </p>
+
+      </div>
+
     </article>
   );
 }
